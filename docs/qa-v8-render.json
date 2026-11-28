@@ -1,0 +1,198 @@
+[
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "batches",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "batches",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "dashboard",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "dashboard",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "finance",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "finance",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "inventory-transactions",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "inventory-transactions",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "inventory",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "inventory",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "livestock-layout",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "livestock-layout",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "livestock",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "livestock",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "operations",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "operations",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "people-attendance",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "people-attendance",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "people-new",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "people-new",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "people-payroll",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "people-payroll",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "people",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "people",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "reports",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "reports",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "client": 390,
+    "screen": "settings",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "client": 1440,
+    "screen": "settings",
+    "errors": []
+  }
+]

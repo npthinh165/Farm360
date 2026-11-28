@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<a class="back-link" href="{{ cancel_url|default:'/' }}">← Quay lại</a>
+<div class="page-heading"><div><p class="eyebrow">{{ farm.name|default:"Farm360" }}</p><h1>{% firstof page_title title "Danh sách" %}</h1>{% if page_subtitle or subtitle %}<p class="page-subtitle">{% firstof page_subtitle subtitle %}</p>{% endif %}</div><div class="page-actions">{% if request.path == "/care/" %}<a class="button button-secondary" href="/care/tasks/">Công việc chăm sóc</a>{% endif %}{% if people_attendance %}<a class="button button-secondary" href="/people/attendance/">Chấm công</a>{% endif %}{% if people_payroll %}<a class="button button-secondary" href="/people/payroll/">Bảng lương</a>{% endif %}{% if export_url %}<a class="button button-secondary" data-export-format="xlsx" href="{{ export_url }}&amp;format=xlsx">Excel</a>{% endif %}{% if create_url %}<a class="button" href="{{ create_url }}">{% include "partials/icon.html" with icon="plus" %}{{ create_label|default:"Thêm mới" }}</a>{% endif %}</div></div>
+{% if tabs %}<nav class="tabs" aria-label="Nhóm dữ liệu">{% for tab in tabs %}<a href="{{ tab.url }}" class="{% if tab.active %}is-active{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }}</a>{% endfor %}</nav>{% endif %}
+<section class="panel list-panel" aria-label="{% firstof page_title title "Danh sách" %}">
+{% include "partials/filters.html" %}
+{% if summary %}<div class="list-summary">{{ summary }}</div>{% endif %}
+{% include "partials/table.html" %}
+{% if page_obj %}<div class="pagination"><span>{{ page_obj.paginator.count }} bản ghi · Trang {{ page_obj.number }}/{{ page_obj.paginator.num_pages }}</span><nav aria-label="Phân trang">{% if page_obj.has_previous %}<a class="button button-secondary" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}page={{ page_obj.previous_page_number }}" rel="prev">Trước</a>{% endif %}{% if page_obj.has_next %}<a class="button button-secondary" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}page={{ page_obj.next_page_number }}" rel="next">Tiếp theo</a>{% endif %}</nav></div>{% endif %}
+</section>
+{% endblock %}
+

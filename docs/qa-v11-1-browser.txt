@@ -1,0 +1,45 @@
+[
+  {
+    "path": "/operations/new/transfer/?area=1&modal=1&return_to=/livestock/areas/1/",
+    "action": "approve_now",
+    "status": "approved",
+    "browser_post": 302
+  },
+  {
+    "path": "/operations/new/animal_out/?batch=1&modal=1&return_to=/batches/1/",
+    "action": "approve_now",
+    "status": "approved",
+    "browser_post": 302
+  },
+  {
+    "path": "/finance/new/income/",
+    "action": "approve_now",
+    "status": "approved",
+    "browser_post": 302
+  },
+  {
+    "path": "/operations/new/stock_in/",
+    "action": "approve_now",
+    "status": "approved",
+    "browser_post": 302
+  },
+  {
+    "path": "/operations/new/stock_out/",
+    "action": "draft",
+    "status": "draft",
+    "browser_post": 302
+  },
+  {
+    "path": "/operations/new/transfer/?area=2&modal=1&return_to=/livestock/areas/2/",
+    "action": "approve_now",
+    "status": "approved",
+    "browser_post": 302
+  },
+  {
+    "path": "/operations/new/stock_out/",
+    "action": "submit",
+    "status": "pending",
+    "browser_post": 302
+  }
+]
+PASS: 7 browser submissions with CSRF and actual FormData; original demo unchanged.

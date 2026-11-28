@@ -1,0 +1,187 @@
+{
+  "screens": 30,
+  "errors": [],
+  "overflow": [],
+  "results": [
+    {
+      "path": "/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/livestock/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/batches/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/batches/?tab=history",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/batches/5/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/livestock/layout/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/operations/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/inventory/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/finance/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/care/tasks/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/people/attendance/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/people/payroll/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/reports/?tab=finance",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/settings/",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/operations/new/animal_out/?batch=1",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": []
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/livestock/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/batches/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/batches/?tab=history",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/batches/5/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/livestock/layout/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/operations/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/inventory/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/finance/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/care/tasks/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/people/attendance/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/people/payroll/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/reports/?tab=finance",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/settings/",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    },
+    {
+      "path": "/operations/new/animal_out/?batch=1",
+      "width": 390,
+      "scroll": 390,
+      "errors": []
+    }
+  ]
+}

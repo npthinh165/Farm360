@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{% firstof title page_title "Tài khoản" %}{% endblock %}
+{% block content %}
+<div class="account-form-wrap"><section class="panel account-panel"><p class="eyebrow">Tài khoản Farm360</p><h1>{% firstof title page_title "Thông tin tài khoản" %}</h1>{% if subtitle or page_subtitle %}<p class="page-subtitle">{% firstof subtitle page_subtitle %}</p>{% endif %}
+{% if done_text %}<div class="message message-success" role="status">{{ done_text }}</div>{% endif %}
+{% if form %}<form method="post" enctype="multipart/form-data" data-submit-form>{% csrf_token %}{% include "partials/fields.html" %}<div class="form-actions"><button type="submit" class="button" data-pending-label="Đang xử lý…">{{ submit_label|default:"Lưu thông tin" }}</button>{% if cancel_url %}<a href="{{ cancel_url }}" class="button button-secondary" data-page-back>Quay lại</a>{% endif %}</div><p class="form-progress" role="status"></p></form>{% endif %}
+{% if help_text %}<p class="field-help">{{ help_text }}</p>{% endif %}
+{% if not request.user.is_authenticated %}<p class="auth-bottom"><a href="/accounts/login/">Quay lại đăng nhập</a></p>{% else %}<p class="auth-bottom"><a href="/accounts/password/">Đổi mật khẩu</a></p>{% endif %}
+</section></div>
+{% endblock %}
+

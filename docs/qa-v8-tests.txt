@@ -1,0 +1,11 @@
+Creating test database for alias 'default'...
+............................................................................................................................................................................................................................/tmp/f8/Farm360/farm/tests/test_backup.py:29: UserWarning: Overriding setting DATABASES can lead to unexpected behavior.
+  with override_settings(DATABASES={'default': {'ENGINE': 'django.db.backends.sqlite3', 'NAME': str(database)}}, MEDIA_ROOT=root/'media'):
+.
+----------------------------------------------------------------------
+Ran 221 tests in 18.750s
+
+OK
+Destroying test database for alias 'default'...
+Found 221 test(s).
+System check identified no issues (0 silenced).

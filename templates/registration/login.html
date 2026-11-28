@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Đăng nhập{% endblock %}
+{% block content %}<section class="auth-card"><h1>Đăng nhập</h1><p class="auth-intro">Chọn thông tin tài khoản của bạn.</p>
+<form method="post" data-submit-form>{% csrf_token %}<input type="hidden" name="next" value="{{ next }}">
+{% if form.non_field_errors %}<div class="form-errors" role="alert" tabindex="-1">{{ form.non_field_errors }}</div>{% endif %}
+<fieldset class="login-methods"><legend class="sr-only">Đăng nhập bằng</legend>{% for option in form.login_method %}<label>{{ option.tag }}<span>{{ option.choice_label }}</span></label>{% endfor %}</fieldset>
+<div class="form-field"><label for="id_username" id="identifier-label">Email / Tên tài khoản</label>{{ form.username }}<p class="field-help" id="identifier-help">Dùng tên tài khoản được cấp hoặc email đã liên kết.</p>{{ form.username.errors }}</div>
+<div class="form-field"><label for="id_password">Mật khẩu</label><div class="password-control">{{ form.password }}<button type="button" data-toggle-password="id_password" aria-label="Hiện mật khẩu" aria-pressed="false">Hiện</button></div>{{ form.password.errors }}</div>
+<a class="auth-forgot" href="/accounts/password-reset/">Quên mật khẩu?</a><button type="submit" class="button button-full primary-touch" data-pending-label="Đang đăng nhập…">Đăng nhập</button><p class="form-progress" role="status"></p>
+</form><p class="auth-bottom">Chưa có tài khoản? <a href="/accounts/register/">Đăng ký chủ trang trại</a></p><p class="auth-bottom"><a href="/accounts/recover-staff/">Khôi phục tài khoản không có email</a></p></section>{% endblock %}

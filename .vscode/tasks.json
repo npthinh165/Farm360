@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Farm360: server local", "type": "shell", "command": "& '.\\.venv\\Scripts\\python.exe' manage.py runserver 127.0.0.1:8000", "isBackground": true, "problemMatcher": []},
+    {"label": "Farm360: tests", "type": "shell", "command": "& '.\\.venv\\Scripts\\python.exe' manage.py test farm.tests", "group": "test", "problemMatcher": []},
+    {"label": "Farm360: migrations", "type": "shell", "command": "& '.\\.venv\\Scripts\\python.exe' manage.py migrate", "problemMatcher": []}
+  ]
+}

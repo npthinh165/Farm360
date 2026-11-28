@@ -1,0 +1,221 @@
+{
+  "checks": [
+    {
+      "width": 360,
+      "route": "/",
+      "status": 200,
+      "scroll": 360,
+      "client": 360,
+      "text": "16px"
+    },
+    {
+      "width": 360,
+      "route": "/batches/",
+      "status": 200,
+      "scroll": 360,
+      "client": 360,
+      "text": "16px"
+    },
+    {
+      "width": 360,
+      "route": "/operations/new/loss/?batch=1",
+      "status": 200,
+      "scroll": 360,
+      "client": 360,
+      "text": "16px"
+    },
+    {
+      "width": 360,
+      "route": "/reports/",
+      "status": 200,
+      "scroll": 360,
+      "client": 360,
+      "text": "16px"
+    },
+    {
+      "width": 360,
+      "route": "/people/new/",
+      "status": 200,
+      "scroll": 360,
+      "client": 360,
+      "text": "16px"
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "status": 200,
+      "scroll": 390,
+      "client": 390,
+      "text": "16px"
+    },
+    {
+      "width": 390,
+      "route": "/batches/",
+      "status": 200,
+      "scroll": 390,
+      "client": 390,
+      "text": "16px"
+    },
+    {
+      "width": 390,
+      "route": "/operations/new/loss/?batch=1",
+      "status": 200,
+      "scroll": 390,
+      "client": 390,
+      "text": "16px"
+    },
+    {
+      "width": 390,
+      "route": "/reports/",
+      "status": 200,
+      "scroll": 390,
+      "client": 390,
+      "text": "16px"
+    },
+    {
+      "width": 390,
+      "route": "/people/new/",
+      "status": 200,
+      "scroll": 390,
+      "client": 390,
+      "text": "16px"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "status": 200,
+      "scroll": 768,
+      "client": 768,
+      "text": "16px"
+    },
+    {
+      "width": 768,
+      "route": "/batches/",
+      "status": 200,
+      "scroll": 768,
+      "client": 768,
+      "text": "16px"
+    },
+    {
+      "width": 768,
+      "route": "/operations/new/loss/?batch=1",
+      "status": 200,
+      "scroll": 768,
+      "client": 768,
+      "text": "16px"
+    },
+    {
+      "width": 768,
+      "route": "/reports/",
+      "status": 200,
+      "scroll": 768,
+      "client": 768,
+      "text": "16px"
+    },
+    {
+      "width": 768,
+      "route": "/people/new/",
+      "status": 200,
+      "scroll": 768,
+      "client": 768,
+      "text": "16px"
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "status": 200,
+      "scroll": 1024,
+      "client": 1024,
+      "text": "16px"
+    },
+    {
+      "width": 1024,
+      "route": "/batches/",
+      "status": 200,
+      "scroll": 1024,
+      "client": 1024,
+      "text": "16px"
+    },
+    {
+      "width": 1024,
+      "route": "/operations/new/loss/?batch=1",
+      "status": 200,
+      "scroll": 1024,
+      "client": 1024,
+      "text": "16px"
+    },
+    {
+      "width": 1024,
+      "route": "/reports/",
+      "status": 200,
+      "scroll": 1024,
+      "client": 1024,
+      "text": "16px"
+    },
+    {
+      "width": 1024,
+      "route": "/people/new/",
+      "status": 200,
+      "scroll": 1024,
+      "client": 1024,
+      "text": "16px"
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "status": 200,
+      "scroll": 1440,
+      "client": 1440,
+      "text": "16px"
+    },
+    {
+      "width": 1440,
+      "route": "/batches/",
+      "status": 200,
+      "scroll": 1440,
+      "client": 1440,
+      "text": "16px"
+    },
+    {
+      "width": 1440,
+      "route": "/operations/new/loss/?batch=1",
+      "status": 200,
+      "scroll": 1440,
+      "client": 1440,
+      "text": "16px"
+    },
+    {
+      "width": 1440,
+      "route": "/reports/",
+      "status": 200,
+      "scroll": 1440,
+      "client": 1440,
+      "text": "16px"
+    },
+    {
+      "width": 1440,
+      "route": "/people/new/",
+      "status": 200,
+      "scroll": 1440,
+      "client": 1440,
+      "text": "16px"
+    }
+  ],
+  "workflow": "employee loss → manager approval → owner reversal; CSV download; mobile menu+filter",
+  "javascript_errors": [],
+  "final_brand_and_report_check": {
+    "date": "2026-11-24",
+    "widths": [
+      360,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "pages": [
+      "login",
+      "reports with grouped consumption"
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "checks": [
+    {
+      "path": "/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/livestock/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/livestock/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/batches/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/batches/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/inventory/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/inventory/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/finance/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/finance/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/reports/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/reports/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/people/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/people/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/settings/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/settings/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/farms/new/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/farms/new/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/areas/new/?return_to=/livestock/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/areas/new/?return_to=/livestock/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/people/new/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/people/new/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/care/tasks/new/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/care/tasks/new/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/finance/new/income/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/finance/new/income/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/transfer/?batch=1",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/transfer/?batch=1",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/stock_in/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/stock_in/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/stock_out/?care=1&batch=1",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/stock_out/?care=1&batch=1",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/care/new/?batch=1&kind=feeding",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/care/new/?batch=1&kind=feeding",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/people/payroll/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/people/payroll/",
+      "width": 390,
+      "render": "OK"
+    },
+    {
+      "path": "/care/tasks/new/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/care/tasks/new/",
+      "browser_payload_http_post": 302,
+      "redirect": "/care/tasks/?date=2026-11-27"
+    },
+    {
+      "path": "/people/new/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/people/new/",
+      "browser_payload_http_post": 302,
+      "redirect": "/people/"
+    },
+    {
+      "path": "/finance/new/income/?batch=1",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/finance/new/income/?batch=1",
+      "browser_payload_http_post": 302,
+      "redirect": "/finance/19/?return_to=%2Ffinance%2F"
+    },
+    {
+      "path": "/operations/new/transfer/?batch=1",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/transfer/?batch=1",
+      "browser_payload_http_post": 302,
+      "redirect": "/operations/20/?return_to=%2Foperations%2F"
+    },
+    {
+      "path": "/operations/new/stock_in/",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/operations/new/stock_in/",
+      "browser_payload_http_post": 302,
+      "redirect": "/operations/21/?return_to=%2Finventory%2Ftransactions%2F"
+    },
+    {
+      "path": "/care/new/?batch=1&kind=feeding",
+      "width": 1440,
+      "render": "OK"
+    },
+    {
+      "path": "/care/new/?batch=1&kind=feeding",
+      "browser_payload_http_post": 302,
+      "redirect": "/care/"
+    }
+  ],
+  "page_errors": [],
+  "note": "Chromium renders server HTML with local JS; POST payload captured from actual click then sent through requests with CSRF; direct Chromium localhost blocked."
+}

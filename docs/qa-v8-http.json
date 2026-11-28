@@ -1,0 +1,482 @@
+[
+  {
+    "role": "owner",
+    "path": "/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/livestock/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/batches/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/livestock/layout/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/operations/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/operations/new/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/record/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/care/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/incidents/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/inventory/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/inventory/transactions/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/inventory/transactions/new/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/finance/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/reports/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/reports/?tab=stock",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/reports/?tab=finance",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/people/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/people/attendance/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/people/payroll/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/settings/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/areas/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/species/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/breeds/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/categories/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/fields/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/audit/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/accounts/profile/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/batches/new/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/inventory/new/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/people/new/",
+    "status": 200
+  },
+  {
+    "role": "owner",
+    "path": "/animals/",
+    "status": 404
+  },
+  {
+    "role": "owner",
+    "path": "/export/inventory/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/livestock/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/batches/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/livestock/layout/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/operations/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/operations/new/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/record/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/care/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/incidents/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/inventory/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/inventory/transactions/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/inventory/transactions/new/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/finance/",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/reports/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/reports/?tab=stock",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/reports/?tab=finance",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/people/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/people/attendance/",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/people/payroll/",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/settings/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/areas/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/species/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/breeds/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/categories/",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/fields/",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/audit/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/accounts/profile/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/batches/new/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/inventory/new/",
+    "status": 200
+  },
+  {
+    "role": "manager",
+    "path": "/people/new/",
+    "status": 403
+  },
+  {
+    "role": "manager",
+    "path": "/animals/",
+    "status": 404
+  },
+  {
+    "role": "manager",
+    "path": "/export/inventory/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/livestock/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/batches/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/livestock/layout/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/operations/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/operations/new/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/record/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/care/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/incidents/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/inventory/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/inventory/transactions/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/inventory/transactions/new/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/finance/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/reports/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/reports/?tab=stock",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/reports/?tab=finance",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/people/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/people/attendance/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/people/payroll/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/settings/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/areas/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/species/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/breeds/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/categories/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/fields/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/audit/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/accounts/profile/",
+    "status": 200
+  },
+  {
+    "role": "employee",
+    "path": "/batches/new/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/inventory/new/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/people/new/",
+    "status": 403
+  },
+  {
+    "role": "employee",
+    "path": "/animals/",
+    "status": 404
+  },
+  {
+    "role": "employee",
+    "path": "/export/inventory/",
+    "status": 403
+  }
+]

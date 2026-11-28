@@ -1,0 +1,611 @@
+{
+  "concurrent_workers": 30,
+  "requests": 120,
+  "all_200": true,
+  "p95_seconds": 1.652,
+  "max_seconds": 2.3781,
+  "mean_seconds": 0.6379,
+  "scope": "Local SQLite, demo dataset, authenticated GET only, development server; not write/load/SLA certification.",
+  "samples": [
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.0709
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.2376
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.147
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.2519
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.293
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.1808
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1347
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.1209
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.2939
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.2052
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1651
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.311
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.3466
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.2158
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1558
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.2386
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.9363
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.8204
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.712
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 2.3461
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.9802
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.8241
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.7282
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 2.247
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 1.0038
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.8381
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.7487
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 2.3781
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 1.0403
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 1.4358
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1403
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.4238
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.3319
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.2165
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1338
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.4888
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.2502
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.1559
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1131
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.3389
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.2396
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.1722
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1321
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.5919
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.3587
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.1632
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1105
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.6391
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.38
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3196
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1471
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.652
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.4619
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.8956
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1923
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.7784
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.4575
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.2676
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1644
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.6637
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.5847
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3243
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1718
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.6891
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.5093
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.267
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2675
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.6025
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.5603
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.379
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.205
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.5263
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.6121
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.4589
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2614
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.4454
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.6412
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.419
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2595
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.4444
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.5588
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.4127
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2504
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.2817
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.6197
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3626
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2276
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.2329
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.536
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3358
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2279
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.2143
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.5912
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3314
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2137
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.0894
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.5219
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3321
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2199
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 1.0358
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.4764
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3282
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.244
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 0.9581
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.4467
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.3447
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2007
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 0.8774
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.4242
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.297
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.2207
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 0.766
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.4068
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.2763
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1999
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 0.7151
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "seconds": 0.3378
+    },
+    {
+      "route": "/batches/",
+      "status": 200,
+      "seconds": 0.223
+    },
+    {
+      "route": "/inventory/",
+      "status": 200,
+      "seconds": 0.1978
+    },
+    {
+      "route": "/reports/",
+      "status": 200,
+      "seconds": 0.6
+    }
+  ]
+}

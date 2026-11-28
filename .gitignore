@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.local-secret
+db.sqlite3*
+media/
+staticfiles/
+backups/
+reference/
+docs/source-report.txt
+docs/source-images/
+test-artifacts/
+
+# V13.1 cloud deployment secrets and temporary files
+node_modules/
+.wrangler/
+.dev.vars*
+.env.*
+!.env.example
+production.env
+*.zip

@@ -1,0 +1,1 @@
+{"name":"farm360-v13-1","version":"13.2.0","private":true,"type":"module","scripts":{"test":"node --test cloudflare/worker.test.mjs","deploy":"wrangler deploy","dev":"wrangler dev"},"devDependencies":{"wrangler":"^4.0.0"}}
